@@ -1,0 +1,79 @@
+{
+  "trip": {
+    "pickup": "Current Location",
+    "drop": "Phoenix Marketcity",
+    "distance": "4.2 km",
+    "duration": "~14 min",
+    "paymentMethod": "Cash / UPI"
+  },
+  "vehicles": [
+    {
+      "id": "bike",
+      "name": "Skyppy Bike",
+      "maxSeats": 1,
+      "eta": "2 min away",
+      "fare": 45,
+      "features": "Beat traffic · Helmet included"
+    },
+    {
+      "id": "auto",
+      "name": "Skyppy Auto",
+      "maxSeats": 3,
+      "eta": "3 min away",
+      "fare": 85,
+      "features": "Quick pickup · No surge"
+    },
+    {
+      "id": "cab",
+      "name": "Skyppy Cab",
+      "maxSeats": 4,
+      "eta": "5 min away",
+      "fare": 160,
+      "features": "AC · Sedan · Comfort"
+    }
+  ],
+  "driver": {
+    "name": "Rajesh Patil",
+    "rating": 4.8,
+    "vehicleNumber": "MH 06 AB 1234",
+    "eta": "3 min",
+    "phone": "+91 98765 43210"
+  },
+  "drivers": [
+    {
+      "name": "Rajesh Patil",
+      "rating": 4.8,
+      "vehicleNumber": "MH 06 AB 1234",
+      "eta": "3 min",
+      "phone": "+91 98765 43210"
+    },
+    {
+      "name": "Amit Deshmukh",
+      "rating": 4.9,
+      "vehicleNumber": "MH 12 CD 4821",
+      "eta": "2 min",
+      "phone": "+91 98234 51092"
+    },
+    {
+      "name": "Suresh Nair",
+      "rating": 4.7,
+      "vehicleNumber": "MH 02 EF 7390",
+      "eta": "4 min",
+      "phone": "+91 97650 84213"
+    },
+    {
+      "name": "Vikram Jadhav",
+      "rating": 4.8,
+      "vehicleNumber": "MH 14 GH 5612",
+      "eta": "3 min",
+      "phone": "+91 99201 63478"
+    },
+    {
+      "name": "Prakash Shinde",
+      "rating": 4.6,
+      "vehicleNumber": "MH 01 JK 9045",
+      "eta": "5 min",
+      "phone": "+91 98192 77341"
+    }
+  ]
+}
