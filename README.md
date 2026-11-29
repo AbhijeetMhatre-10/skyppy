@@ -6,9 +6,9 @@ A mobile-first ride booking experience designed in **Figma** and partially built
 
 ## 🔗 Project Links
 
-- 🎨 **Figma Design File:** [Add your Figma Link Here]
-- 💻 **GitHub Repository:** [Add your GitHub Repo Link Here]
-- 🚀 **Live Demo (Vercel):** [Add your Vercel Live Link Here]
+- 🎨 **Figma Design File:** https://www.figma.com/design/4fIUamiAITjr3WCYHsIl27/Skyppy?node-id=0-1&t=lH0XJhIpTZs0vMCb-1
+- 💻 **GitHub Repository:** https://github.com/AbhijeetMhatre-10/skyppy
+- 🚀 **Live Demo (Vercel):** https://skyppy-app.vercel.app/
 
 ---
 
